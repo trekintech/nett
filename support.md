@@ -12,9 +12,9 @@ Questions, a figure that looks wrong, or something not working? Email **admin@tr
 
 **How do I restore Nett Pro on a new phone?** Open the paywall from any Pro feature and tap Restore purchases, signed in with the same Apple ID.
 
-**How do I cancel Nett Pro?** In the app, Account › Nett Pro › Manage, or in iOS Settings › your name › Subscriptions. Cancel at least 24 hours before the renewal date.
+**How do I cancel Nett Pro?** In the app, Account › Manage or cancel, or in iOS Settings › your name › Subscriptions. Cancel at least 24 hours before the renewal date.
 
-**How do I get a refund?** Refunds go through Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com). Email us too if something went wrong and we'll help.
+**How do I get a refund?** In the app, Account › Nett Pro › Request a refund, or at [reportaproblem.apple.com](https://reportaproblem.apple.com). Refunds go through Apple. You can cancel for a refund within 14 days of subscribing, of your first payment after a free trial, and of each yearly renewal. Email us too if something went wrong and we'll help.
 
 **Where's my data?** On your device. If you switch on iCloud Backup it's also in your own private iCloud account, which we can't see. Details are in the [privacy policy](https://nett.trekintech.com/privacy-policy).
 
